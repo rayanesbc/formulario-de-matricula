@@ -22,11 +22,47 @@
 
         <h1>Formulário de Matrícula</h1>
         <p>Complete o formulário abaixo para matricular seu filho na escola de educação infantil Estrelas do Amanhã.</p>
+
+        <form method="post" enctype="multipart/form-data">
+          <fieldset class="child-info">
+            <legend>Informações do Aluno</legend>
+
+            <div class="input-wrapper">
+              <label for="fullname">Nome completo</label>
+              <input type="text" id="fullname" name="fullname" placeholder="Digite o nome completo do aluno">
+            </div>
+            <div class="input-wrapper">
+              <label for="birth">Data de nascimento</label>
+              <input type="date" id="birth" name="birth">
+            </div>
+
+            <div class="select-wrapper">
+              <label for="gender">Sexo</label>
+              <select name="gender" id="gender">
+                <option value="" disabled selected>Selecione</option>
+                <option value="male">Masculino</option>
+                <option value="female">Feminino</option>
+                <option value="na">Prefiro não responder</option>
+              </select>
+            </div>
+
+            <div class="textarea-wrapper">
+              <label for="medical-info">Informações médicas</label>
+              <textarea id="medical-info" name="medical-info" placeholder="Descreva qualquer informação médica relevante sobre o aluno" cols="30" rows="10"></textarea>
+            </div>
+
+            <div class="droparea-wrapper">
+              <input type="file" id="birth-file" name="birth-file">
+              <img src="assets/icons/cloud-upload.svg" alt="Ícone de upload de arquivo">
+              <p>Clique aqui para <br /> selecionar os arquivos</p>
+            </div>
+          </fieldset>
+        </form>
       </div>
     </main>
 
     <aside>
-      <div class="aside-container">
+      <div class=" aside-container">
         <header>
           <img src="assets/logo.svg" alt="Logo da escola Estrelas do Amanhã">
           <h2>Porque cada momento de <span>aprendizado</span> conta</h2>
