@@ -8,6 +8,9 @@ input, textarea, select {
   border-radius: .5rem;
   padding: .75rem 1rem;
   font: var(--text);
+  placeholder {
+    color: gray-400;
+  }
 }
 
 label {
@@ -45,4 +48,22 @@ input[type="date"] {
 select {
   background: url('/../assets/icons/arrow-down-01.svg') no-repeat calc(100% - 1rem);
   background-size: 1.25rem;
+}
+
+.address .flex {
+  gap: 1.25rem;
+}
+
+.input-wrapper:has([disabled]) {
+  opacity: 0.5;
+}
+
+input {
+  &[disabled] {
+    background-color: var(--surface-disabled);
+
+    border: 1px solid var(--stroke-default);
+
+    color: var(--text-primary);
+  }
 }
