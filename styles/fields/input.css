@@ -2,8 +2,9 @@ input, textarea, select {
   appearance: none;  // Remove o estilo padrão dos campos dos navegadores
   display: block;
   width: 100%;
-  border: 1px solid var(--stroke-default);
+  border: 2px solid transparent;
   border-radius: .5rem;
+  outline: 1px solid var(--stroke-default);
   padding: .75rem 1rem;
   font: var(--text);
   placeholder {
@@ -20,7 +21,7 @@ label {
 
 input:focus, textarea:focus, select:focus, input[type="date"]:focus-within {
   outline: .25rem solid var(--surface-secondary);
-  border: .125rem solid var(--stroke-highlight);
+  border-color: var(--stroke-highlight);
   outline-offset: .1px; // Para exibir a borda em outro navegador
 }
 
